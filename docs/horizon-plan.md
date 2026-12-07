@@ -6,6 +6,9 @@ icon: lucide/folder-code
 
 This document outlines the migration from our current Shopify theme (based on Dawn) to the new blocks-based Horizon architecture.
 
+!!! tip "Phase 0 audit"
+    The current-state inventory and the section-by-section scope for a close-to-1:1 rebuild on Horizon are in **[Scope overview](index.md)**: what's native, what needs custom code, effort, decisions and risks.
+
 ## Context
 
 In 2025, Shopify announced the release of Horizon, a new theme block based architecture that replaces the traditional section-based template system. This architecture provides a more flexible and maintainable way to build and customize Shopify themes.

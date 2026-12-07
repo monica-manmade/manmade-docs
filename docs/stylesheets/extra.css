@@ -1,0 +1,11 @@
+.md-grid {
+  max-width: none;
+}
+
+@media screen and (min-width: 60em) {
+    .md-header__source {
+        display: block;
+        width: none;
+        max-width: none;
+    }
+}
