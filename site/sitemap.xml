@@ -4,7 +4,22 @@
         <loc>https://www.example.com/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/horizon/</loc>
+        <loc>https://www.example.com/horizon-migration/section-matrix/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/horizon-migration/design-system/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/overview/apps/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/overview/one-store/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/overview/workflow/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/overview/plan/</loc>
       </url>
       <url>
         <loc>https://www.example.com/bundles/</loc>

@@ -11,12 +11,28 @@ site_name = "Manmade Dev Docs"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Horizon Migration" = "horizon.md" },
+  { "Horizon Migration" = [
+    { "Summary" = "index.md" },
+    # Detail pages (horizon-migration/*) hidden from the nav for now; still built.
+    { "Section matrix" = "horizon-migration/section-matrix.md" },
+    # { "Global" = "horizon-migration/global.md" },
+    { "Design system" = "horizon-migration/design-system.md" },
+    { "Apps: build or buy" = "overview/apps.md" },
+    { "One store or two?" = "overview/one-store.md" },
+    { "Repo & workflow" = "overview/workflow.md" },
+    { "Plan & next steps" = "overview/plan.md" },
+    # { "Product page" = "horizon-migration/product-page.md" },
+    # { "Collection & cart" = "horizon-migration/collection-and-cart.md" },
+    # { "Content & pages" = "horizon-migration/content-and-pages.md" },
+    # { "Apps: build or buy (detail)" = "horizon-migration/apps.md" },
+    # { "One store or two? (detail)" = "horizon-migration/one-store.md" },
+    # { "Repo & workflow (detail)" = "horizon-migration/workflow.md" },
+    # { "Decisions & questions" = "horizon-migration/decisions.md" },
+  ] },
   { "Bundles" = "bundles.md" },
 ]
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
@@ -37,7 +53,7 @@ features = [
   # "header.autohide",
   # "navigation.expand",
   "navigation.footer",
-  "navigation.indexes",
+  # "navigation.indexes",  # off so the home page shows as "Summary" in the nav
   "navigation.instant",
   "navigation.instant.prefetch",
   # "navigation.instant.progress",
